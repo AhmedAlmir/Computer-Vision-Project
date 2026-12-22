@@ -2,4 +2,3 @@ streamlit
 tensorflow-cpu
 numpy
 pillow
-tensorflow-cpu==X.Y.Z
